@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zonemd-rr-check"
+version = "0.1.0"
+description = "Reports whether one saved DNS ZONEMD line has a legal serial, scheme, hash algorithm, and digest length."
+requires-python = ">=3.9"
+license = "MIT"
+dependencies = []
+keywords = ["zonemd", "dns", "dnssec", "rfc8976", "digest", "zone", "validator", "cli"]
+readme = "README.md"
+
+[project.scripts]
+zonemd-rr-check = "zonemd_rr_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/zonemd-rr-check"
+Repository = "https://github.com/bde-labs/zonemd-rr-check"
+Issues = "https://github.com/bde-labs/zonemd-rr-check/issues"
+
+[tool.setuptools]
+packages = ["zonemd_rr_check"]
